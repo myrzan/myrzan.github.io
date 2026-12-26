@@ -1,0 +1,6 @@
+{
+  "_comment": "Удалённый конфиг Baursak Empire. Здесь нет переопределений — игра работает на встроенных значениях. Поля: Docs/remote-config/README.md в репозитории игры.",
+  "format": 1,
+  "configVersion": 1,
+  "minAppVersion": "1.0.2"
+}
